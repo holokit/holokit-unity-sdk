@@ -161,11 +161,28 @@ Requires Unity 6000.3 LTS or later, AR Foundation / ARKit 6.7.0, iOS 27.0 or lat
 
 ### Fixed
 
-- Stereo drew everything about 2.3 cm off on iPhone 15 Pro, most visibly the hands: its
-  `CameraOffset.y` (-32.54 mm, half the phone's width less the bezel) put the AR camera mid-phone,
-  so the eyes were placed 2.3 cm too high. Now -55.3 mm, checked in a HoloKit X against a still hand.
-  16 Pro, 17 Pro and 18 Pro (`iPhone17,1`, `iPhone18,1`, `iPhone19,1`, `iPhone19,2`) had copied the
-  value and now use -56.8 mm from their display geometry, not yet checked in a headset.
+- Stereo placed the eyes wrongly on 26 of the 34 iPhones that run iOS 27, moving every virtual
+  object by up to 2.7 cm (iPhone 13 mini). `CameraOffset` now comes from Apple's dimensional
+  drawings (developer.apple.com/accessories/dimensional-drawings; iPhone 11 series and SE 2 from the
+  2021 Accessory Design Guidelines) for every iPhone from the 11 to the 18 Pro Max. It runs from the
+  main camera, the lens with the ~80° keep-out cone that ARKit tracks with, to the middle of the
+  phone's far long edge, the edge the phone stands on in HoloKit X: the headset's eye point is fixed
+  relative to that edge (HoloKit X CAD, 28.2 mm below it on the 11 Pro and 11 Pro Max). On an iPhone
+  15 Pro with iOS 27 all 22 world-tracking formats, 4K included, use the wide camera (80-82°
+  diagonal), the lens with the 86° cone; the ultra wide's cone is 123°, the telephoto's 33°. The 11
+  Pro and the 12, 13 and 14 Pro and Pro Max already matched to 0.01 mm. Wrong before:
+  - iPhone 15 Pro: y was -32.54 mm, half the phone's width less the bezel, which drew everything 2.4
+    cm too low. 0.6.0-preview.4 estimated -55.3 mm; the drawing gives -56.43 mm.
+  - iPhone 12, 12 mini, 13, 13 mini, 14 and 14 Plus: the ultra wide lens instead of the main camera,
+    or another model's value for it (14 to 27 mm off).
+  - iPhone 15, 15 Plus and 15 Pro Max: measured to the display instead of the housing edge (2.8 to
+    3.3 mm).
+  - iPhone 11, SE 2, SE 3, 16, 16 Plus, 16e, 17 and Air: other models' values (4 to 16 mm). 16 Pro
+    to 18 Pro Max: the 15 Pro and 15 Pro Max values (x 1.5 to 1.6 mm, y 0.5 to 3.8 mm).
+  z is now the main camera's keep-out cone tip to the front glass (derived from other drawing
+  dimensions for the SE 2, SE 3 and 16e, whose drawings do not give it), and the bottom border the
+  drawing's housing to display active area. iPhone XS and XS Max (no iOS 27) are unchanged.
+  `PhoneModelListTests.CameraOffsetFollowsAppleDrawing` checks every phone against the drawing.
 - Two hands (0.6.0-preview.1 to preview.3): the hand skeleton showed only the first hand, and with
   two hands the thumb and index tips could be drawn up to 9 cm off, between the hands.
   `HandSkeletonView` now draws every tracked hand (`HandSkeleton.BuildHands`). `HandJointSmoother`

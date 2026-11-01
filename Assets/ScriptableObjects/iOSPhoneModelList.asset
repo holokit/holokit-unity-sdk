@@ -43,8 +43,8 @@ MonoBehaviour:
       ScreenResolution: {x: 0, y: 0}
       ScreenDpi: 326
       ViewportBottomOffset: 0
-      CameraOffset: {x: 0.059955, y: -0.05932, z: -0.00591}
-      ScreenBottomBorder: 0.00452
+      CameraOffset: {x: 0.062975, y: -0.06324, z: -0.0066}
+      ScreenBottomBorder: 0.00557
   - ModelName: iPhone12,3
     Description: iPhone 11 Pro
     ModelSpecs:
@@ -67,15 +67,15 @@ MonoBehaviour:
       ScreenResolution: {x: 1334, y: 750}
       ScreenDpi: 326
       ViewportBottomOffset: 0
-      CameraOffset: {x: 0.066935, y: -0.0658, z: -0.00591}
-      ScreenBottomBorder: 0.00452
+      CameraOffset: {x: 0.05898, y: -0.05683, z: -0.00531}
+      ScreenBottomBorder: 0.00438
   - ModelName: iPhone13,2
     Description: iPhone 12
     ModelSpecs:
       ScreenResolution: {x: 0, y: 0}
       ScreenDpi: 460
       ViewportBottomOffset: 0
-      CameraOffset: {x: 0.060625, y: -0.05879, z: -0.00633}
+      CameraOffset: {x: 0.046345, y: -0.05879, z: -0.00501}
       ScreenBottomBorder: 0.00347
   - ModelName: iPhone13,1
     Description: iPhone 12 Mini
@@ -83,8 +83,8 @@ MonoBehaviour:
       ScreenResolution: {x: 2340, y: 1080}
       ScreenDpi: 476
       ViewportBottomOffset: 0
-      CameraOffset: {x: 0.060625, y: -0.05879, z: -0.00633}
-      ScreenBottomBorder: 0.00347
+      CameraOffset: {x: 0.0408, y: -0.05354, z: -0.00501}
+      ScreenBottomBorder: 0.00327
   - ModelName: iPhone13,3
     Description: iPhone 12 Pro
     ModelSpecs:
@@ -107,7 +107,7 @@ MonoBehaviour:
       ScreenResolution: {x: 0, y: 0}
       ScreenDpi: 460
       ViewportBottomOffset: 0
-      CameraOffset: {x: 0.06147, y: -0.05964, z: -0.00781}
+      CameraOffset: {x: 0.04911, y: -0.04728, z: -0.00633}
       ScreenBottomBorder: 0.00347
   - ModelName: iPhone14,4
     Description: iPhone 13 Mini
@@ -115,8 +115,8 @@ MonoBehaviour:
       ScreenResolution: {x: 2340, y: 1080}
       ScreenDpi: 476
       ViewportBottomOffset: 0
-      CameraOffset: {x: 0.061475, y: -0.05964, z: -0.00848}
-      ScreenBottomBorder: 0.00347
+      CameraOffset: {x: 0.04254, y: -0.041, z: -0.00633}
+      ScreenBottomBorder: 0.00327
   - ModelName: iPhone14,2
     Description: iPhone 13 Pro
     ModelSpecs:
@@ -139,15 +139,15 @@ MonoBehaviour:
       ScreenResolution: {x: 1334, y: 750}
       ScreenDpi: 326
       ViewportBottomOffset: 0
-      CameraOffset: {x: 0.061475, y: -0.05964, z: -0.00848}
-      ScreenBottomBorder: 0.00347
+      CameraOffset: {x: 0.05898, y: -0.05683, z: -0.00531}
+      ScreenBottomBorder: 0.00438
   - ModelName: iPhone14,7
     Description: iPhone 14
     ModelSpecs:
       ScreenResolution: {x: 2532, y: 1170}
       ScreenDpi: 460
       ViewportBottomOffset: 0
-      CameraOffset: {x: 0.061475, y: -0.05964, z: -0.00848}
+      CameraOffset: {x: 0.048725, y: -0.04689, z: -0.00875}
       ScreenBottomBorder: 0.00347
   - ModelName: iPhone14,8
     Description: iPhone 14 Plus
@@ -155,7 +155,7 @@ MonoBehaviour:
       ScreenResolution: {x: 2778, y: 1284}
       ScreenDpi: 458
       ViewportBottomOffset: 0
-      CameraOffset: {x: 0.06787, y: -0.06552, z: -0.00851}
+      CameraOffset: {x: 0.05512, y: -0.05277, z: -0.00876}
       ScreenBottomBorder: 0.00347
   - ModelName: iPhone15,2
     Description: iPhone 14 Pro
@@ -179,23 +179,23 @@ MonoBehaviour:
       ScreenResolution: {x: 2556, y: 1179}
       ScreenDpi: 460
       ViewportBottomOffset: 0
-      CameraOffset: {x: 0.04818, y: -0.042715, z: -0.0069}
-      ScreenBottomBorder: 0.003275
+      CameraOffset: {x: 0.04818, y: -0.04599, z: -0.0069}
+      ScreenBottomBorder: 0.00327
   - ModelName: iPhone15,5
     Description: iPhone 15 Plus
     ModelSpecs:
       ScreenResolution: {x: 2796, y: 1290}
       ScreenDpi: 460
       ViewportBottomOffset: 0
-      CameraOffset: {x: 0.054805, y: -0.048845, z: -0.0069}
-      ScreenBottomBorder: 0.003275
+      CameraOffset: {x: 0.054805, y: -0.05212, z: -0.0069}
+      ScreenBottomBorder: 0.00327
   - ModelName: iPhone16,1
     Description: iPhone 15 Pro
     ModelSpecs:
       ScreenResolution: {x: 2556, y: 1179}
       ScreenDpi: 460
       ViewportBottomOffset: 0
-      CameraOffset: {x: 0.039895, y: -0.0553, z: -0.00759}
+      CameraOffset: {x: 0.039895, y: -0.05643, z: -0.00759}
       ScreenBottomBorder: 0.00276
   - ModelName: iPhone16,2
     Description: iPhone 15 Pro Max
@@ -203,7 +203,7 @@ MonoBehaviour:
       ScreenResolution: {x: 2796, y: 1290}
       ScreenDpi: 460
       ViewportBottomOffset: 0
-      CameraOffset: {x: 0.04652, y: -0.0598, z: -0.00773}
+      CameraOffset: {x: 0.04652, y: -0.06256, z: -0.00773}
       ScreenBottomBorder: 0.00276
   - ModelName: iPhone17,3
     Description: iPhone 16
@@ -211,101 +211,101 @@ MonoBehaviour:
       ScreenResolution: {x: 2556, y: 1179}
       ScreenDpi: 460
       ViewportBottomOffset: 0
-      CameraOffset: {x: 0.04818, y: -0.042715, z: -0.0069}
-      ScreenBottomBorder: 0.003275
+      CameraOffset: {x: 0.04248, y: -0.05801, z: -0.0069}
+      ScreenBottomBorder: 0.00327
   - ModelName: iPhone17,4
     Description: iPhone 16 Plus
     ModelSpecs:
       ScreenResolution: {x: 2796, y: 1290}
       ScreenDpi: 460
       ViewportBottomOffset: 0
-      CameraOffset: {x: 0.054805, y: -0.048845, z: -0.0069}
-      ScreenBottomBorder: 0.003275
+      CameraOffset: {x: 0.049105, y: -0.06414, z: -0.0069}
+      ScreenBottomBorder: 0.00327
   - ModelName: iPhone17,1
     Description: iPhone 16 Pro
     ModelSpecs:
       ScreenResolution: {x: 2622, y: 1206}
       ScreenDpi: 460
       ViewportBottomOffset: 0
-      CameraOffset: {x: 0.039895, y: -0.0568, z: -0.00759}
-      ScreenBottomBorder: 0.00276
+      CameraOffset: {x: 0.041395, y: -0.05728, z: -0.00797}
+      ScreenBottomBorder: 0.00244
   - ModelName: iPhone17,2
     Description: iPhone 16 Pro Max
     ModelSpecs:
       ScreenResolution: {x: 2868, y: 1320}
       ScreenDpi: 460
       ViewportBottomOffset: 0
-      CameraOffset: {x: 0.04652, y: -0.0598, z: -0.00773}
-      ScreenBottomBorder: 0.00276
+      CameraOffset: {x: 0.048105, y: -0.06341, z: -0.00797}
+      ScreenBottomBorder: 0.00236
   - ModelName: iPhone17,5
     Description: iPhone 16e
     ModelSpecs:
       ScreenResolution: {x: 2532, y: 1170}
       ScreenDpi: 460
       ViewportBottomOffset: 0
-      CameraOffset: {x: 0.04652, y: -0.0598, z: -0.00773}
-      ScreenBottomBorder: 0.00276
+      CameraOffset: {x: 0.060035, y: -0.0582, z: -0.00608}
+      ScreenBottomBorder: 0.00347
   - ModelName: iPhone18,3
     Description: iPhone 17
     ModelSpecs:
       ScreenResolution: {x: 2622, y: 1206}
       ScreenDpi: 460
       ViewportBottomOffset: 0
-      CameraOffset: {x: 0.04818, y: -0.042715, z: -0.0069}
-      ScreenBottomBorder: 0.003275
+      CameraOffset: {x: 0.043465, y: -0.05783, z: -0.00701}
+      ScreenBottomBorder: 0.00244
   - ModelName: iPhone18,4
     Description: iPhone Air
     ModelSpecs:
       ScreenResolution: {x: 2736, y: 1260}
       ScreenDpi: 460
       ViewportBottomOffset: 0
-      CameraOffset: {x: 0.054805, y: -0.048845, z: -0.0069}
-      ScreenBottomBorder: 0.003275
+      CameraOffset: {x: 0.0618, y: -0.05841, z: -0.00692}
+      ScreenBottomBorder: 0.00258
   - ModelName: iPhone18,1
     Description: iPhone 17 Pro
     ModelSpecs:
       ScreenResolution: {x: 2622, y: 1206}
       ScreenDpi: 460
       ViewportBottomOffset: 0
-      CameraOffset: {x: 0.039895, y: -0.0568, z: -0.00759}
-      ScreenBottomBorder: 0.00276
+      CameraOffset: {x: 0.041395, y: -0.05748, z: -0.00886}
+      ScreenBottomBorder: 0.00264
   - ModelName: iPhone18,2
     Description: iPhone 17 Pro Max
     ModelSpecs:
       ScreenResolution: {x: 2868, y: 1320}
       ScreenDpi: 460
       ViewportBottomOffset: 0
-      CameraOffset: {x: 0.04652, y: -0.0598, z: -0.00773}
-      ScreenBottomBorder: 0.00276
+      CameraOffset: {x: 0.048105, y: -0.06361, z: -0.00885}
+      ScreenBottomBorder: 0.00256
   - ModelName: iPhone19,1
     Description: iPhone 18 Pro
     ModelSpecs:
       ScreenResolution: {x: 2622, y: 1206}
       ScreenDpi: 460
       ViewportBottomOffset: 0
-      CameraOffset: {x: 0.039895, y: -0.0568, z: -0.00759}
-      ScreenBottomBorder: 0.00276
+      CameraOffset: {x: 0.041395, y: -0.05748, z: -0.00781}
+      ScreenBottomBorder: 0.00264
   - ModelName: iPhone19,2
     Description: iPhone 18 Pro
     ModelSpecs:
       ScreenResolution: {x: 2622, y: 1206}
       ScreenDpi: 460
       ViewportBottomOffset: 0
-      CameraOffset: {x: 0.039895, y: -0.0568, z: -0.00759}
-      ScreenBottomBorder: 0.00276
+      CameraOffset: {x: 0.041395, y: -0.05748, z: -0.00781}
+      ScreenBottomBorder: 0.00264
   - ModelName: iPhone19,3
     Description: iPhone 18 Pro Max
     ModelSpecs:
       ScreenResolution: {x: 2868, y: 1320}
       ScreenDpi: 460
       ViewportBottomOffset: 0
-      CameraOffset: {x: 0.04652, y: -0.0598, z: -0.00773}
-      ScreenBottomBorder: 0.00276
+      CameraOffset: {x: 0.048105, y: -0.06361, z: -0.00781}
+      ScreenBottomBorder: 0.00256
   - ModelName: iPhone19,7
     Description: iPhone 18 Pro Max
     ModelSpecs:
       ScreenResolution: {x: 2868, y: 1320}
       ScreenDpi: 460
       ViewportBottomOffset: 0
-      CameraOffset: {x: 0.04652, y: -0.0598, z: -0.00773}
-      ScreenBottomBorder: 0.00276
+      CameraOffset: {x: 0.048105, y: -0.06361, z: -0.00781}
+      ScreenBottomBorder: 0.00256
